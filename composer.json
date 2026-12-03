@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/payperdownload",
+    "description": "Framework to set up a pay-per-download workflow in eZ Publish",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/payperdownload",
+    "authors": [
+        {
+            "name": "mugoweb",
+            "homepage": "https://github.com/mugoweb",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/payperdownload/issues",
+        "source": "https://github.com/se7enxweb/payperdownload"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "payperdownload",
+        "exponential-extension-name": "payperdownload",
+        "ezpublish-legacy-extension-name": "payperdownload"
+    }
+}
